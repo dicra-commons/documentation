@@ -1,0 +1,237 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 5rem 0 3.5rem;
+  background: radial-gradient(circle at top, rgba(196, 123, 85, 0.22), transparent 55%),
+    linear-gradient(130deg, rgba(42, 33, 23, 0.06), rgba(255, 255, 255, 0));
+}
+
+.heroGlow {
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(111, 117, 97, 0.28), transparent 70%);
+  top: -200px;
+  right: -180px;
+  filter: blur(2px);
+  pointer-events: none;
+}
+
+.heroInner {
+  position: relative;
+  z-index: 1;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  text-align: left;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--misteo-border);
+  background: var(--misteo-surface);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+}
+
+.heroTitle {
+  font-size: clamp(2.4rem, 4vw, 4rem);
+  margin: 1.1rem 0 0.8rem;
+  line-height: 1.05;
+}
+
+.heroSubtitle {
+  font-size: 1.2rem;
+  max-width: 600px;
+  color: var(--misteo-text-muted);
+}
+
+.heroActions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 2rem 0 2.5rem;
+}
+
+.partnerRow {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin: 0 0 2.5rem;
+}
+
+.partnerLogo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  background: rgba(15, 18, 28, 0.85);
+  border: 1px solid rgba(15, 18, 28, 0.2);
+}
+
+.partnerRow img {
+  height: 54px;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 14px rgba(12, 16, 24, 0.2));
+}
+
+:global([data-theme='light']) .partnerLogo {
+  background: #1c2235;
+  border-color: rgba(12, 16, 24, 0.18);
+}
+
+:global([data-theme='dark']) .partnerLogo {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.highlightGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+.highlightCard {
+  padding: 1.4rem;
+  border-radius: 16px;
+  background: var(--misteo-surface);
+  border: 1px solid var(--misteo-border);
+  box-shadow: var(--misteo-shadow);
+}
+
+.highlightCard h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  padding: 4rem 0 5rem;
+}
+
+.structureSection {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  align-items: center;
+  padding: 0 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.structureList {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+
+.structureList span {
+  display: inline-block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.structurePanel {
+  padding: 2rem;
+  border-radius: 20px;
+  background: linear-gradient(160deg, var(--misteo-surface), rgba(196, 123, 85, 0.1));
+  border: 1px solid var(--misteo-border);
+}
+
+.panelTitle {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.7rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: var(--misteo-text-muted);
+}
+
+.treeBlock {
+  display: grid;
+  gap: 0.6rem;
+  font-family: var(--ifm-font-family-monospace);
+}
+
+.treeIndent {
+  padding-left: 1rem;
+}
+
+.treeIndentTwo {
+  padding-left: 2rem;
+}
+
+.treeIndentThree {
+  padding-left: 3rem;
+}
+
+.pillarsSection {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.pillarsGrid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;
+}
+
+.pillarCard {
+  padding: 1.6rem;
+  border-radius: 16px;
+  background: var(--misteo-surface);
+  border: 1px solid var(--misteo-border);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pillarCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--misteo-shadow-strong);
+}
+
+.pillarCard span {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+}
+
+.ctaSection {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+  border-radius: 20px;
+  background: linear-gradient(120deg, rgba(196, 123, 85, 0.18), rgba(111, 117, 97, 0.14));
+  border: 1px solid var(--misteo-border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (max-width: 996px) {
+  .hero {
+    padding: 4rem 0 3rem;
+  }
+
+  .ctaSection {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "apps": [
+    {
+      "name": "dicra-docs",
+      "script": "npm",
+      "args": "run serve",
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+node_modules
+build
+.docusaurus
+.env
+.env.*
+*.log
+.git
+.idea
+.vscode
+npm-debug.log*

@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Primary, deepened Terracotta (link text ~4.9:1 on white, AA) */
+  --ifm-color-primary: #a85d3c;
+  --ifm-color-primary-dark: #9c5638;
+  --ifm-color-primary-darker: #975436;
+  --ifm-color-primary-darkest: #864a30;
+  --ifm-color-primary-light: #b16d50;
+  --ifm-color-primary-lighter: #b57559;
+  --ifm-color-primary-lightest: #bb8167;
+
+  /* Functional palette */
+  --ifm-color-success: #6d8c4a;
+  --ifm-color-warning: #d8a553;
+  --ifm-color-info: #7ca2ac;
+  --ifm-color-danger: #9b3e33;
+
+  /* Typography */
+  --ifm-font-family-base: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --ifm-heading-font-family: 'Instrument Serif', 'Space Grotesk', serif;
+  --ifm-code-font-size: 92%;
+  --ifm-font-color-base: #374151;
+  --ifm-heading-color: #2a2a2a;
+
+  /* Surfaces, warm neutrals */
+  --ifm-background-color: #f3efe6;
+  --ifm-navbar-background-color: #ffffff;
+  --ifm-footer-background-color: #2a2a2a;
+  --misteo-surface: #ffffff;
+  --misteo-border: rgba(139, 128, 115, 0.22);
+  --misteo-text-muted: #8b8073;
+  --misteo-accent: #6f7561;
+  --misteo-accent-strong: #b8563c;
+  --misteo-shadow: 0 18px 40px rgba(42, 33, 23, 0.08);
+  --misteo-shadow-strong: 0 20px 45px rgba(42, 33, 23, 0.16);
+  --docusaurus-highlighted-code-line-bg: rgba(196, 123, 85, 0.14);
+}
+
+[data-theme='dark'] {
+  /* Primary, lightened Terracotta for contrast on dark */
+  --ifm-color-primary: #d89b73;
+  --ifm-color-primary-dark: #c9906b;
+  --ifm-color-primary-darker: #c28c68;
+  --ifm-color-primary-darkest: #ad7c5c;
+  --ifm-color-primary-light: #dda784;
+  --ifm-color-primary-lighter: #dfad8c;
+  --ifm-color-primary-lightest: #e3b79a;
+
+  --ifm-color-success: #8fb06b;
+  --ifm-color-warning: #e2b86f;
+  --ifm-color-info: #9bbfc8;
+  --ifm-color-danger: #c9614f;
+
+  --ifm-font-color-base: #e6e1d6;
+  --ifm-heading-color: #f3efe6;
+
+  --ifm-background-color: #1b1a18;
+  --ifm-navbar-background-color: #211f1c;
+  --ifm-footer-background-color: #161513;
+  --misteo-surface: rgba(42, 40, 36, 0.85);
+  --misteo-border: rgba(200, 193, 181, 0.16);
+  --misteo-text-muted: #b7ad9e;
+  --misteo-accent: #8f9a7e;
+  --misteo-accent-strong: #cf7a5e;
+  --misteo-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  --misteo-shadow-strong: 0 20px 45px rgba(0, 0, 0, 0.45);
+  --docusaurus-highlighted-code-line-bg: rgba(216, 155, 115, 0.2);
+}
+
+.navbar__title {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.navbar__logo img {
+  height: 28px;
+}
+
+[data-theme='light'] .navbar__logo img {
+  filter: invert(1);
+}
+
+.hero--primary {
+  background: none;
+}
+
+.button.button--outline {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+.footer__title {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+}
+
+/* Doc screenshots (docx-sourced images) */
+.markdown img[src*='/img/dicra-doc/'] {
+  display: block;
+  margin: 1.5rem auto;
+  max-width: 100%;
+  border: 1px solid var(--misteo-border);
+  border-radius: 10px;
+  box-shadow: var(--misteo-shadow);
+}
+
+/* Side-by-side screenshot groups */
+.markdown .img-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.markdown .img-row img[src*='/img/dicra-doc/'] {
+  margin: 0;
+  flex: 1 1 0;
+  min-width: 220px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
