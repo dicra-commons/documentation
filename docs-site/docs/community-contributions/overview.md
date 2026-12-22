@@ -59,7 +59,7 @@ Interested parties may collaborate with DiCRA for:
 - sector-specific applications (agriculture, urban planning, insurance, etc.)
 - research and technical partnerships
 
-If your organization is interested in collaborating, send a detailed email to `support@dicra.nabard.org` with the subject line `Collaboration with DiCRA: [Name of Organisation]`, and include:
+If your organization is interested in collaborating, send a detailed email to `dicra.support@nabard.org` with the subject line `Collaboration with DiCRA: [Name of Organisation]`, and include:
 
 - your organization name
 - proposed use case
