@@ -84,7 +84,7 @@ Response time: 2-3 business days.
 
 ### Email Support
 
-- Email: `support@dicra.nabard.org`
+- Email: `dicra.support@nabard.org`
 - Subject line example: `DiCRA [Portal Name] - [Feature] Error`
 
 Include:
